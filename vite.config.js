@@ -10,7 +10,7 @@ export default defineConfig({
       '@': path.resolve(__dirname, './src'),
     },
   },
-  base: '/barkat-mart/',
+  base: '/',
   server: {
     proxy: {
       '/api': 'http://localhost:5000',
